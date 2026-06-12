@@ -1,0 +1,93 @@
+execute_arquivo("dependencias/autocarregamento.sol")
+
+local HTML = importe("castele_tecnologia.motores_renderizacao.html.aplicacao")
+
+local argumentos = arg
+
+se #argumentos < 1 então
+    exiba("Matutino - Ferramenta de Build")
+    exiba("")
+    exiba("Uso: sol matutino [comando] [plataforma]")
+    exiba("")
+    exiba("Comandos disponíveis:")
+    exiba("  ajuda                   Exibe esta mensagem de ajuda")
+    exiba("  renderize arvore        Exibe a árvore da aplicação no terminal")
+    exiba("  renderize html          Renderiza o HTML de todas as rotas no terminal")
+    exiba("  compile html            Compila o HTML e salva os arquivos em construcao/web/")
+    exiba("  limpe                   Remove a pasta construcao/ com todos os arquivos gerados")
+fim
+
+se #argumentos > 0 então
+
+    se argumentos[1] == "ajuda" então
+        exiba("Matutino - Ferramenta de Build")
+        exiba("")
+        exiba("Uso: sol matutino [comando] [plataforma]")
+        exiba("")
+        exiba("Comandos disponíveis:")
+        exiba("  ajuda                   Exibe esta mensagem de ajuda")
+        exiba("  renderize arvore        Exibe a árvore da aplicação no terminal")
+        exiba("  renderize html          Renderiza o HTML de todas as rotas no terminal")
+        exiba("  compile html            Compila o HTML e salva os arquivos em construcao/web/")
+        exiba("  limpe                   Remove a pasta construcao/ com todos os arquivos gerados")
+    fim
+
+    se argumentos[1] == "renderize" então
+        se argumentos[2] == nulo então
+            exiba("Erro: informe a plataforma.")
+            exiba("  Uso: sol matutino renderize [arvore|html]")
+        fim
+
+        se argumentos[2] == "arvore" então
+            local aplicação = carregue_arquivo("inicio.sol")
+            local minha_aplicação = aplicação()
+            exiba(nds.serialize(minha_aplicação))
+        fim
+
+        se argumentos[2] == "html" então
+            local aplicação = carregue_arquivo("inicio.sol")
+            local html = HTML(aplicação())
+            local Registro = importe("castele_tecnologia.motores_renderizacao.html.registro")
+
+            para chave, valor em obtenha_pares(html.roteador.rotas) faça
+                local arvore_da_rota = valor.responda()
+                Registro:traduza_nó(arvore_da_rota)
+                html.conteúdo = { arvore_da_rota }
+                exiba("--- Rota: " .. chave .. " ---")
+                exiba(html:renderize())
+            fim
+        fim
+
+        se argumentos[2] ~= nulo e argumentos[2] ~= "arvore" e argumentos[2] ~= "html" então
+            exiba("Erro: plataforma inválida para renderize.")
+            exiba("  Opções disponíveis: arvore, html")
+        fim
+    fim
+
+    se argumentos[1] == "compile" então
+        se argumentos[2] == nulo então
+            exiba("Erro: informe a plataforma.")
+            exiba("  Uso: sol matutino compile [html]")
+        fim
+
+        se argumentos[2] == "html" então
+            sistema_operacional.crie_pasta("construcao")
+            sistema_operacional.crie_pasta("construcao/web")
+            local aplicação = carregue_arquivo("inicio.sol")
+            local html = HTML(aplicação())
+            html:compile("construcao/web/")
+            exiba("Compilação concluída! Arquivos gerados em construcao/web/")
+        fim
+
+        se argumentos[2] ~= nulo e argumentos[2] ~= "html" então
+            exiba("Erro: plataforma inválida para compile.")
+            exiba("  Opções disponíveis: html")
+        fim
+    fim
+
+    se argumentos[1] == "limpe" então
+        sistema_operacional["execute"]("rd /s /q construcao")
+        exiba("Limpeza concluída!")
+    fim
+
+fim

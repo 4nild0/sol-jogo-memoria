@@ -1,0 +1,5 @@
+pacote.caminho = pacote.caminho .. ";./fontes/?.sol"
+pacote.caminho = pacote.caminho .. ";./dependencias/?.sol"
+pacote.caminho = pacote.caminho .. ";./dependencias/castele_tecnologia/?.sol"
+pacote.caminho = pacote.caminho .. ";./dependencias/castele_tecnologia/motores_renderizacao/?.sol"
+pacote.caminho = pacote.caminho .. ";./dependencias/castele_tecnologia/motores_renderizacao/html/?.sol"

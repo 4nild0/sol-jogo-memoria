@@ -1,0 +1,2392 @@
+[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h 
+C:\Desenvolvimento\castele-tecnologia-tarefas>CD  ls  dir
+ O volume na unidade C não tem nome.    
+ O Número de Série do Volume é 44E4-D8E6]0;C:\Windows\system32\cmd.exe - dir
+
+ Pasta de C:\Desenvolvimento\castele-tecnologia-tarefas
+
+08/06/2026  19:30    <DIR>          .
+08/06/2026  19:30    <DIR>          ..
+29/05/2026  17:06                96 .env
+29/05/2026  19:27    <DIR>          dependencias
+29/05/2026  16:47    <DIR>          documentacao
+02/06/2026  23:06    <DIR>          fontes
+05/06/2026  16:04               550 inicio.sol
+29/05/2026  16:50                 0 manifesto.nds
+03/06/2026  22:41             1.690 matutino
+29/05/2026  17:04    <DIR>          recursos
+08/06/2026  19:31             2.077 terminal.log
+02/06/2026  23:02    <DIR>          testes
+03/06/2026  00:03    <DIR>          web
+               5 arquivo(s)          4.413 bytes
+               8 pasta(s)   122.199.994.368 bytes disponíveis
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas>cd html
+O sistema não pode encontrar o caminho especificado.]0;C:\Windows\system32\cmd.exe - cd  html
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas>d cd motores_renderizacao
+O sistema não pode encontrar o caminho especificado.]0;C:\Windows\system32\cmd.exe - cd  motores_renderizacao
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas>dir
+]0;C:\Windows\system32\cmd.exe - dir O volume na unidade C não tem nome.
+ O Número de Série do Volume é 44E4-D8E6
+
+ Pasta de C:\Desenvolvimento\castele-tecnologia-tarefas
+
+08/06/2026  19:30    <DIR>          .
+08/06/2026  19:30    <DIR>          ..
+29/05/2026  17:06                96 .env
+29/05/2026  19:27    <DIR>          dependencias
+29/05/2026  16:47    <DIR>          documentacao
+02/06/2026  23:06    <DIR>          fontes
+05/06/2026  16:04               550 inicio.sol
+29/05/2026  16:50                 0 manifesto.nds
+03/06/2026  22:41             1.690 matutino
+29/05/2026  17:04    <DIR>          recursos
+08/06/2026  19:31             3.535 terminal.log
+02/06/2026  23:02    <DIR>          testes
+03/06/2026  00:03    <DIR>          web
+               5 arquivo(s)          5.871 bytes
+               8 pasta(s)   122.199.965.696 bytes disponíveis
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas>cd dependencias
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias>de car ste) le_tecnologo ia
+'de' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias>c c de castele_tecnologia[25l[7;60H[?25h[25le castele_tecnologia  [7;60H[?25h[25l castele_tecnologia  [7;60H[?25h[25lc castele_tecnologia[7;61H[?25h[25lcd castele_tecnologia[7;62H[?25h[25l[7;60Hcd castele_tecnologia [?25h
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia>cd [25l[7;79Hcd castele_tecnologia[?25h[25l[7;79Hde castele_tecnologia [?25h[25l[7;79Hcd dependencias       [7;94H[?25h[25l[7;79Hdir[13X[?25h[25l[7;79Hcd motores_renderizacao[?25h
+]0;C:\Windows\system32\cmd.exe - cd  motores_renderizacao]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao>cd html
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\sol   Producao\
+sol\sol elemento_Teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_Teste.solC:\Producao\sol\sol: elemento_Teste.sol:1: module 'html' not found:
+        no field package.preload['html']
+        no file 'C:\Producao\sol\sol\html.sol'
+        no file 'C:\Producao\sol\sol\html\init.sol'
+        no file 'C:\Producao\sol\html.sol'
+        no file 'C:\Producao\sol\html\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\html.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\html\init.sol'
+        no file '.\html.sol'
+        no file '.\html\init.sol'
+        no file 'C:\Producao\sol\html.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\html.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\html.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        elemento_Teste.sol:1: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_Teste.sol[25l[6;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_este.sol[K[7;18H[?25h[25l[6;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K[7;19H[?25h[25l[6;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K[?25h
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: elemento_teste.sol:1: module 'html' not found:
+        no field package.preload['html']
+        no file 'C:\Producao\sol\sol\html.sol'
+        no file 'C:\Producao\sol\sol\html\init.sol'
+        no file 'C:\Producao\sol\html.sol'
+        no file 'C:\Producao\sol\html\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\html.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\html\init.sol'
+        no file '.\html.sol'
+        no file '.\html\init.sol'
+        no file 'C:\Producao\sol\html.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\html.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\html.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        elemento_teste.sol:1: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html id="coluna-esquerda" class="coluna">teste</html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html>
+<html class="coluna" id="coluna-esquerda">teste</html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html id="coluna-esquerda" class="coluna">teste</html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: 'package.cpath' must be a string
+rastreamento de pilha:
+        [C]: em ?
+        [C]: em global 'importe'
+        elemento_teste.sol:2: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><header></header></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[7;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25l[H<!DOCType html><html><header></header></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head></head></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;105H[?25h[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K[?25h[25l[H(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K[?25h[25l[H(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K[3;47H[?25h[25l[H(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[3;47H[?25h[25l[H(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[3;47H[?25hcd dependencias;cas    \castele_T  _tecnologia\motores_renderizacao\html
+]0;C:\Windows\system32\cmd.exe - cd  dependencias\castele_tecnologia\motores_renderizacao\html]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol aplicacao.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  aplicacao.sol]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol aplicacao.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  aplicacao.sol]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol aplicacao.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  aplicacao.sol]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol aplicacao.sol             elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: Erro loading module 'metadado.dado' from file '.\metadado\dado.sol':
+        .\metadado\dado.sol:10: esperava 'então' near '='
+rastreamento de pilha:
+        [C]: em ?
+        [C]: em global 'importe'
+        elemento_teste.sol:3: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\metadado\dado.sol:10: tentativa de index um valor nulo (local 'propriedades')
+rastreamento de pilha:
+        .\metadado\dado.sol:10: em local 'Meta'
+        elemento_teste.sol:9: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>clear
+'clear' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>cls
+[25l[H[K
+[K
+[K
+[K
+[K
+[K[2;1H[?25hC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>cls
+[25l[H[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K
+[K
+[K
+[K[2;105H[?25hcls[25l[2;105Hclear[?25h
+'clear' não é reconhecido como um comando interno[55X
+ou externo, um programa operável ou um arquivo em lotes.[48X
+[104X
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>clear[25l[6;105HC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol aplicacao.sol[K[?25h
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  aplicacao.sol]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol aplicacao.sol[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>cd dependenc
+ias\castele_tecnologia\motores_renderizacao\html[K[?25h
+O sistema não pode encontrar o caminho especificado.]0;C:\Windows\system32\cmd.exe - cd  dependencias\castele_tecnologia\motores_renderizacao\html
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lcd dependenc[6;105H[?25h
+ias\castele_tecnologia\motores_renderizacao\html[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol aplicacao.sol[K[?25h[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K[?25h[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>clear       
+[K[5;110H[?25h[25l[5;105Hcls   [5;108H[?25h[25l[5;105Hclear[?25hC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol aplicacao.sol[K[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>cd dependenc
+ias\castele_tecnologia\motores_renderizacao\html[K[?25h[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol aplicacao.sol[K[?25h[25l[5;1HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>clear       
+[K[5;110H[?25h[25l[5;105Hcls   [5;108H[?25h[25l[5;105Hclear[?25hC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta></meta></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>Pr[25l[6;105H   [6;105H[?25h[25l[HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head></html>   
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head></html>   
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[5;105H[?25h[25l[HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head></html>   
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[HC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head></html>   
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[5;105H[?25h[25l
+C:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: elemento_teste.sol:25: tentativa de call um valor nulo (global 'Paragráfo')
+rastreamento de pilha:
+        elemento_teste.sol:25: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: elemento_teste.sol:20: tentativa de call um valor nulo (global 'Fundamento')
+rastreamento de pilha:
+        elemento_teste.sol:20: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[6;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25l[Hsol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[Hsol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[5;105H[?25h[25l[Hsol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[Hsol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[5;105H[?25h[25l[Hsol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta content="width=device-width, initial-scale=1.1" name="viewport" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;105H[?25h[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25hcd dependencias
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias>cd castele)te   _tecnologia
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia>cd motores_renderizacxa ca   ao
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao>cd html
+
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:| \Producao\
+sol\sol h elemento_sol.    teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\elemento.sol:80: tentativa de index um valor nulo (global 'meta_atributos')
+rastreamento de pilha:
+        .\elemento.sol:80: em method 'renderize_nó'
+        .\elemento.sol:141: em method 'renderize'
+        elemento_teste.sol:34: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\elemento.sol:80: tentativa de index um valor nulo (local 'meta_atributos')
+rastreamento de pilha:
+        .\elemento.sol:80: em method 'renderize_nó'
+        .\elemento.sol:141: em method 'renderize'
+        elemento_teste.sol:34: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\elemento.sol:80: tentativa de index um valor nulo (local 'meta_atributos')
+rastreamento de pilha:
+        .\elemento.sol:80: em method 'renderize_nó'
+        .\elemento.sol:141: em method 'renderize'
+        elemento_teste.sol:34: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[8;105H[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[8;105H[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[8;105H[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K[?25h[25l[H        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K[8;105H[?25hC:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\atributos\classe.sol:1: module 'atributo' not found:
+        no field package.preload['atributo']
+        no file 'C:\Producao\sol\sol\atributo.sol'
+        no file 'C:\Producao\sol\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\atributo.sol'
+        no file 'C:\Producao\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo\init.sol'
+        no file '.\atributo.sol'
+        no file '.\atributo\init.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file 'C:\Producao\sol\atributo.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\atributo.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\atributo.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        .\atributos\classe.sol:1: em main chunk
+        [C]: em global 'importe'
+        elemento_teste.sol:11: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\atributos\classe.sol:1: module 'atributo' not found:
+        no field package.preload['atributo']
+        no file 'C:\Producao\sol\sol\atributo.sol'
+        no file 'C:\Producao\sol\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\atributo.sol'
+        no file 'C:\Producao\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo\init.sol'
+        no file '.\atributo.sol'
+        no file '.\atributo\init.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file 'C:\Producao\sol\atributo.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\atributo.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\atributo.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        .\atributos\classe.sol:1: em main chunk
+        [C]: em global 'importe'
+        elemento_teste.sol:11: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\atributos\classe.sol:2: module 'atributo' not found:
+        no field package.preload['atributo']
+        no file 'C:\Producao\sol\sol\atributo.sol'
+        no file 'C:\Producao\sol\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\atributo.sol'
+        no file 'C:\Producao\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo\init.sol'
+        no file '.\atributo.sol'
+        no file '.\atributo\init.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file 'atributo.sol'
+        no file 'C:\Producao\sol\atributo.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\atributo.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\atributo.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        .\atributos\classe.sol:2: em main chunk
+        [C]: em global 'importe'
+        elemento_teste.sol:11: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.solC:\Producao\sol\sol: .\atributos\classe.sol:1: module 'atributo' not found:
+        no field package.preload['atributo']
+        no file 'C:\Producao\sol\sol\atributo.sol'
+        no file 'C:\Producao\sol\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\atributo.sol'
+        no file 'C:\Producao\sol\atributo\init.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo.sol'
+        no file 'C:\Producao\sol\..\share\sol\1.0\atributo\init.sol'
+        no file '.\atributo.sol'
+        no file '.\atributo\init.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file '../atributo.sol'
+        no file 'C:\Producao\sol\atributo.dll'
+        no file 'C:\Producao\sol\..\lib\sol\1.0\atributo.dll'
+        no file 'C:\Producao\sol\loadall.dll'
+        no file '.\atributo.dll'
+rastreamento de pilha:
+        [C]: em global 'importe'
+        .\atributos\classe.sol:1: em main chunk
+        [C]: em global 'importe'
+        elemento_teste.sol:11: em main chunk
+        [C]: em ?
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25lC:\Producao\[9;105H[?25h
+sol\sol elemento_teste.sol
+]0;C:\Windows\system32\cmd.exe - C:\Producao\sol\sol  elemento_teste.sol<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>
+]0;C:\Windows\system32\cmd.exe
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[25l[H        elemento_teste.sol:11: em main chunk[K
+        [C]: em ?[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>C:\Producao\
+sol\sol elemento_teste.sol[K
+<!DOCType html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.1" /></head><body><mai
+n><h1>Página Principal</h1><p>Olá Mundo!</p></main></body></html>[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas\dependencias\castele_tecnologia\motores_renderizacao\html>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[9;105H[?25h[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.      
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]       
+(c) Microsoft Corporation. Todos os direitos rese
+rvados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>   
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6
+466][K
+(c) Microsoft Corporation. Todos os di
+reitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-
+tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;9H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.64
+66][K
+(c) Microsoft Corporation. Todos os dir
+eitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-t
+arefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;8H[?25hopencode
+'opencode' não é reconhecido como um co
+mando interno[K
+ou externo, um programa operável ou um 
+arquivo em lotes.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-t
+arefas>[Kcçear     clear
+'clear' não é reconhecido como um coman
+do interno[K
+ou externo, um programa operável ou um 
+arquivo em lotes.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-t
+arefas>[K[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[2J[m[HMicrosoft Windows [versão 10.0.19045.6466]]0;C:\Windows\system32\cmd.exe[?25h
+(c) Microsoft Corporation. Todos os direitos reservados.
+[56X
+C:\Desenvolvimento\castele-tecnologia-tarefas>[10X[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.      
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466][K
+(c) Microsoft Corporation. Todos os direitos reservados.  
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[4;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]     
+(c) Microsoft Corporation. Todos os direitos re
+servados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas> 
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]
+[K
+(c) Microsoft Corporation. Todos os direit
+os reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tare
+fas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;5H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466
+][K
+(c) Microsoft Corporation. Todos os direi
+tos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tar
+efas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;6H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]
+[K
+(c) Microsoft Corporation. Todos os direit
+os reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tare
+fas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;5H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]  
+(c) Microsoft Corporation. Todos os direitos
+ reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefa
+s>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;3H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]   
+(c) Microsoft Corporation. Todos os direitos 
+reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas
+>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;2H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]    
+(c) Microsoft Corporation. Todos os direitos r
+eservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;1H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]     
+(c) Microsoft Corporation. Todos os direitos re
+servados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas> 
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]      
+(c) Microsoft Corporation. Todos os direitos res
+ervados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>  
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]       
+(c) Microsoft Corporation. Todos os direitos rese
+rvados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>   
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]      
+(c) Microsoft Corporation. Todos os direitos res
+ervados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>  
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]     
+(c) Microsoft Corporation. Todos os direitos re
+servados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas> 
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[5;47H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]    
+(c) Microsoft Corporation. Todos os direitos r
+eservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas>
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;1H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]   
+(c) Microsoft Corporation. Todos os direitos 
+reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefas
+>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;2H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]  
+(c) Microsoft Corporation. Todos os direitos
+ reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tarefa
+s>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;3H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466] 
+(c) Microsoft Corporation. Todos os direito
+s reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-taref
+as>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[6;4H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466]
+[K
+(c) Microsoft Corporation. Todos os direit
+os reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tare
+fas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;5H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.646
+6][K
+(c) Microsoft Corporation. Todos os dire
+itos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-ta
+refas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;7H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.64
+66][K
+(c) Microsoft Corporation. Todos os dir
+eitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-t
+arefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;8H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6
+466][K
+(c) Microsoft Corporation. Todos os di
+reitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-
+tarefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;9H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.64
+66][K
+(c) Microsoft Corporation. Todos os dir
+eitos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-t
+arefas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;8H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.646
+6][K
+(c) Microsoft Corporation. Todos os dire
+itos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-ta
+refas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;7H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466
+][K
+(c) Microsoft Corporation. Todos os direi
+tos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tar
+efas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;6H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.646
+6][K
+(c) Microsoft Corporation. Todos os dire
+itos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-ta
+refas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;7H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466
+][K
+(c) Microsoft Corporation. Todos os direi
+tos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tar
+efas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;6H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.646
+6][K
+(c) Microsoft Corporation. Todos os dire
+itos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-ta
+refas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;7H[?25h[25l[HMicrosoft Windows [versão 10.0.19045.6466
+][K
+(c) Microsoft Corporation. Todos os direi
+tos reservados.[K
+[K
+C:\Desenvolvimento\castele-tecnologia-tar
+efas>[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[7;6H[?25h
